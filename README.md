@@ -9,9 +9,10 @@ Before this I was the sole systems engineer for three manufacturing plants, so m
 | Project | What it is | What it shows |
 |---|---|---|
 | [Praxis](https://github.com/AngelP17/Praxis) | Manufacturing operations platform (Next.js frontend, FastAPI/Python services) | Full-stack product work end to end |
-| [Cellguard](https://github.com/AngelP17/Cellguard) | Reliability control plane with policy-as-code release gates and incident response | SRE and release engineering |
-| [Vigil](https://github.com/AngelP17/Vigil) | Distributed industrial historian for manufacturing telemetry (Rust) | Systems programming, time-series data |
-| [Setpoint](https://github.com/AngelP17/Setpoint) | GitOps control plane that detects PLC configuration drift | Industrial/OT meets Kubernetes |
+| [Cellguard](https://github.com/AngelP17/Cellguard) | Release gate that evaluates job failures and error budgets, then allows or blocks a deploy (Rails prototype with a local simulator) | SRE and release engineering |
+| [Vigil](https://github.com/AngelP17/Vigil) | Local-first incident intelligence for manufacturing lines: explainable detection, operator actions and replayable evidence (Rust, working prototype on demo data) | Systems programming, verifiable audit trails |
+| [Setpoint](https://github.com/AngelP17/Setpoint) | Kubernetes operator that detects PLC register drift and corrects it or raises an alert, per register (Rust, tested on a simulated PLC) | Industrial/OT meets Kubernetes |
+| [Spindle](https://github.com/AngelP17/Spindle) | Local PySpark and Delta Lake pipeline for Backblaze drive data; a full Q1 2026 replay (30.6M raw rows) matches all 33 models in Backblaze's published report | Data engineering, reconciliation, data quality |
 | [Governor](https://github.com/AngelP17/Governor) | Kubernetes SRE lab with Terraform, GitOps and Prometheus | Platform and infrastructure as code |
 | [mcp-fault-lab](https://github.com/AngelP17/mcp-fault-lab) | Runs the MCP Python SDK client through injected network faults with OpenTelemetry tracing and reports what breaks | AI tooling reliability, chaos testing |
 
