@@ -1,8 +1,8 @@
 ## Hi, I'm Angel Pinzon
 
-Solutions Engineer in Panama City. I build automation, AI and infrastructure systems that keep real operations running, and I care most about what happens after deploy: observability, failure handling and recovery.
+Engineer in Panama City. I build automation, AI and infrastructure systems that keep real operations running, and I care most about what happens after deploy: observability, failure handling and recovery.
 
-Before this I was the sole systems engineer for three manufacturing plants, so most of my projects start from a production problem rather than a tutorial.
+Most of my projects start from a production problem rather than a tutorial.
 
 ### Featured work
 
@@ -18,7 +18,7 @@ Before this I was the sole systems engineer for three manufacturing plants, so m
 
 ### Highlights
 
-- Won a Grainger citizen-development hackathon (2026)
+- Won a citizen-development hackathon (2026)
 - B.S. Computer Engineering, University of Arkansas (2025)
 
 ### Stack
